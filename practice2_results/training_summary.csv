@@ -1,0 +1,12 @@
+run,num_envs,planned_iterations,iteration_index,weight_box_target,weight_robot_target_qpos,weight_gripper_box,mean_reward,training_seconds,mean_box_target,mean_robot_target_qpos
+baseline,4096,1001,450,8,0.3,4,1273.717896,,0.483774,0.287817
+baseline,4096,1001,499,8,0.3,4,1317.667236,,0.572222,0.241793
+baseline,4096,1001,1000,8,0.3,4,1410.93,4413,0.7280,0.2233
+half_iters,4096,500,499,8,0.3,4,1124.59,2252,0.4085,0.2700
+box_target_40,4096,1001,1000,40,0.3,4,848.47,4383,0.0664,0.2968
+robot_target_30,4096,1001,450,8,30,4,4532.83,,0.0000,0.9912
+eval_full,4096,1001,1000,8,0.3,4,1366.67,9530,,
+eval_control,512,30,29,8,0.3,4,338.56,195,,
+eval_box,512,30,29,20,0.3,4,333.10,182,,
+eval_qpos,512,30,29,8,10,4,1240.26,169,,
+eval_gripper,512,30,29,8,0.3,2,182.46,201,,
